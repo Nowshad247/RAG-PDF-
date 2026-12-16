@@ -1,0 +1,24 @@
+{
+  "name": "pdf-summary-chat-web",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@payloadcms/db-postgres": "latest",
+    "@payloadcms/next": "latest",
+    "@payloadcms/richtext-lexical": "latest",
+    "cli-color": "^2.0.4",
+    "graphql": "latest",
+    "next": "15.3.9",
+    "payload": "latest",
+    "react": "19.1.10",
+    "react-dom": "19.1.10",
+    "typescript": "5.8.3",
+    "@types/node": "22.15.21",
+    "@types/react": "19.1.2"
+  },
+  "devDependencies": {}
+}
